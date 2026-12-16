@@ -122,9 +122,7 @@ watch(() => route.fullPath, closeMenu)
           <span class='navbar-toggler-icon' />
         </button>
 
-        <NuxtLink :to='defaultBoardPath' title='appConfig.title' class='navbar-brand pe-0 pe-md-3'>
-          {{ appConfig.title }}
-        </NuxtLink>
+        <div class='navbar-brand pe-0 pe-md-3'>{{ appConfig.title }}</div>
 
         <div class='navbar-nav flex-row order-md-last'>
           <div class='d-flex'>
