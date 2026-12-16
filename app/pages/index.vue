@@ -7,8 +7,8 @@ useHead({ title: 'AgileSeason' });
   <div class='page-body'>
     <div class='container-fluid text-center py-5'>
       <h1>AgileSeason</h1>
-      <NuxtLink to='/boards/42' class='btn btn-primary mt-3'>
-        Перейти к доске
+      <NuxtLink to='/boards' class='btn btn-primary mt-3'>
+        Войти
       </NuxtLink>
     </div>
   </div>
