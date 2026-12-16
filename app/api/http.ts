@@ -113,7 +113,7 @@ export const httpApi: BoardApi = {
   async fetchCurrentUser() {
     const data = await gql<{ user: ApiCurrentUser | null }>(CURRENT_USER_QUERY)
     // без токена (или с неверным) бэкенд отвечает user: null
-    if (!data.user) throw new Error('Не авторизован: проверьте NUXT_PUBLIC_API_TOKEN')
+    if (!data.user) throw new Error('Не авторизован')
     return data.user
   },
 
