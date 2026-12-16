@@ -50,7 +50,7 @@ const boardId = Number(route.params.id)
 const boardPath = `/boards/${boardId}`
 
 // ---------- загрузка данных ----------
-const boardName = ref('Задачи')
+const boardName = ref('Загрузка...')
 const columns = ref<Column[]>([])
 const isLoading = ref(true)
 const loadError = ref('')
