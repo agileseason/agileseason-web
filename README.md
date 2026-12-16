@@ -14,7 +14,7 @@ pnpm install
 Start the development server on `http://localhost:3300`:
 
 ```bash
-pnpm dev -p 3300
+pnpm dev -p 3333
 ```
 
 ### .env
